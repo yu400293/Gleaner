@@ -1,0 +1,39 @@
+name: 问题反馈
+description: 报告使用中遇到的问题，可附截图
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "感谢帮忙测试。这里是公开页面，请不要上传整本书、账号、密码或其他私人信息。截图可直接拖到下面的文本框中。"
+  - type: input
+    id: version
+    attributes:
+      label: App 版本
+      placeholder: 例如 0.1.1-beta
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号和系统版本
+      placeholder: 例如 Pixel 8 / Android 16
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样出现的问题？
+      description: 请按操作顺序说明，涉及导入时请注明 EPUB、TXT 等格式。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际表现
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或录屏（可选）
+      description: 可直接粘贴或拖入；请先遮挡私人信息。
