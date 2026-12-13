@@ -4,9 +4,9 @@
 
 ## 下载与安装
 
-[下载 Android 0.1.1 测试版 APK](https://github.com/yu400293/Gleaner/releases/download/v0.1.1-beta/Gleaner-0.1.1-android-beta.apk) · 59.6 MiB / 62.5 MB。
+[下载 Android 0.1.2 测试版 APK](https://github.com/yu400293/Gleaner/releases/download/v0.1.2-beta/Gleaner-0.1.2-android-beta.apk) · 59.6 MiB / 62.5 MB。
 
-[版本说明、校验和与词典许可](https://github.com/yu400293/Gleaner/releases/tag/v0.1.1-beta)
+[版本说明、校验和与词典许可](https://github.com/yu400293/Gleaner/releases/tag/v0.1.2-beta)
 
 请下载 `.apk`，不要下载 Source code 压缩包。打开 APK 后按手机提示允许当前浏览器或文件管理器安装，完成后可撤回该来源的安装权限。若系统阻止安装，请反馈具体提示，不要关闭全部安全保护。
 
