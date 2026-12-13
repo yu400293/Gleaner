@@ -1,9 +1,11 @@
 # Gleaner
 
-读自己的英文书，遇到生词就查一查，连同原句一起收藏。复习时，点一下就能回到书里。
+博主希望有一个app能在看英文书的同时记录生词，形成单词本以便之后复习，所以用Chatgpt做了这个APP.
+名字Gleaner取意于法国画家Jean-François Millet的一幅画《拾麦穗者》，就像在阅读过程中记录下一个个单词。
+ios版暂时不知道有什么好办法上传，不过从网页端进去试用：
 
-[下载安卓版（测试版）](https://github.com/yu400293/Gleaner/releases/download/v0.1.2-beta/Gleaner-0.1.2-android-beta.apk)
+[安卓版下载（测试版）](https://github.com/yu400293/Gleaner/releases/download/v0.1.2-beta/Gleaner-0.1.2-android-beta.apk)
 
-遇到问题？在 App 的「设置 → 报告问题」里告诉我，可以附截图。
+遇到你觉得希望改进的地方欢迎在 App 的「设置 → 报告问题」里告诉我，可以附截图，这里先提起那感谢你对Gleaner app提出的宝贵意见:D
 
-离线词典：[ECDICT](https://github.com/skywind3000/ECDICT)。
+app中的离线词典来自：[ECDICT](https://github.com/skywind3000/ECDICT)。
