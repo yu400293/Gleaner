@@ -1,6 +1,6 @@
 # Gleaner
 
-博主希望有一个app能在看英文书的同时记录生词，形成单词本以便之后复习，所以用Chatgpt做了这个APP.
+由于希望有一个app能在看英文书的同时记录生词，形成单词本以便之后复习，所以用Chatgpt做了这个APP.
 
 名字Gleaner取意于法国画家Jean-François Millet的一幅画《拾麦穗者》🌾，就像在阅读过程中记录下一个个单词。
 ios版暂时不知道有什么好办法上传，不过从网页端进去试用：https://gleaner-reader.pages.dev
